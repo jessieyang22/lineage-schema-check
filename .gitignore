@@ -1,0 +1,5 @@
+vendor/
+.venv/
+__pycache__/
+.pytest_cache/
+results_run.log
